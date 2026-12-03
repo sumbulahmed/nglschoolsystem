@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  /* Confirmed Brand Color Palette — NGL School System */
+  --color-navy: #17365D;
+  --color-navy-dark: #102744;
+  --color-navy-soft: #EEF3F8;
+  --color-sky: #2878B5;
+  --color-sky-dark: #1F6091;
+  --color-sky-soft: #EDF5FA;
+  --color-gold: #F2B544;
+  --color-gold-dark: #D99B29;
+  --color-gold-soft: #FDF6E7;
+  --color-surface: #F5F7FA;
+  --color-ink: #1C2733;
+  --color-ink-muted: #526171;
+  --color-rule: #DCE3EC;
+
+  /* Editorial Institutional Typography */
+  --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background-color: #ffffff;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3 {
+    font-family: var(--font-serif);
+    letter-spacing: -0.01em;
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid var(--color-sky);
+    outline-offset: 2px;
+  }
+}
+
+.section-container {
+  width: 100%;
+  max-width: 74rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .section-container {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .section-container {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+}
