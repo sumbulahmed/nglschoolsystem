@@ -101,14 +101,14 @@ export const homeIntroData = {
   heading: 'Structured Schooling in Karachi Since 2017',
   paragraphs: [
     'Established in 2017 in Orangi Town, Karachi, NGL School System offers English-medium education from Montessori to Matric. Students progress step by step from Playgroup and Montessori classes through Primary, Middle, and Secondary schooling.',
-    'Under the leadership of Principal Mehreen Shakeel, the school combines academic preparation for the Board of Secondary Education Karachi (BSEK) with Qanoon-e-Shariyat classes, emphasizing character building, moral values, and overall personality development.',
+    'Under the leadership of Principal Mehreen Qadeer, the school combines academic preparation for the Board of Secondary Education Karachi (BSEK) with Qanoon-e-Shariyat classes, emphasizing character building, moral values, and overall personality development.',
   ],
 };
 
 export const principalMessageData = {
   eyebrow: 'School Leadership',
   heading: 'A Message from the Principal',
-  name: 'Mehreen Shakeel',
+  name: 'Mehreen Qadeer',
   designation: 'Principal, NGL School System',
   paragraphs: [
     'At NGL School System, we believe that education is not limited to academic achievement; it is about nurturing confident, responsible, and morally grounded individuals. Since our establishment in 2017, our commitment has been to provide quality education while promoting character building, Islamic and moral values, and modern learning.',

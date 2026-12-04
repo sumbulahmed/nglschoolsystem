@@ -4,7 +4,7 @@ import { siteAssets } from '../../assets';
 import SectionHeading from './SectionHeading';
 
 /**
- * Editorial "A Message from the Principal" section featuring Principal Mehreen Shakeel's
+ * Editorial "A Message from the Principal" section featuring Principal Mehreen Qadeer's
  * verified portrait photograph, full institutional message, and signature treatment.
  */
 export default function PrincipalMessageSection({ background = 'tint' }) {

@@ -4,10 +4,10 @@
  * Verified school information:
  * - School Name: NGL School System
  * - Established: 2017
- * - Principal: Mehreen Shakeel
+ * - Principal: Mehreen Qadeer
  * - Address: C-17, Sector 12-L, Orangi Town, Karachi, Pakistan
  * - Contact Number: +92 335 2308732
- * - Email: info@nglschoolsystem.online
+ * - Emails: info@nglschoolsystem.online, nglschoolsystem@gmail.com
  * - Education: Montessori to Matric
  * - Education Board: Board of Secondary Education Karachi (BSEK)
  * - Medium of Instruction: English
@@ -20,7 +20,7 @@ export const siteConfig = {
   schoolName: 'NGL School System',
   shortMark: 'NGL',
   established: '2017',
-  principal: 'Mehreen Shakeel',
+  principal: 'Mehreen Qadeer',
   location: 'Karachi, Pakistan',
   area: 'Orangi Town, Karachi',
   educationLevel: 'Montessori to Matric',
@@ -53,9 +53,34 @@ export const contactDetails = {
   phoneHref: 'tel:+923352308732',
   email: 'info@nglschoolsystem.online',
   emailHref: 'mailto:info@nglschoolsystem.online',
+  emails: [
+    {
+      address: 'info@nglschoolsystem.online',
+      href: 'mailto:info@nglschoolsystem.online',
+    },
+    {
+      address: 'nglschoolsystem@gmail.com',
+      href: 'mailto:nglschoolsystem@gmail.com',
+    },
+  ],
   mapsSearchUrl: `https://www.google.com/maps/search/?api=1&query=${encodedAddress}`,
   mapsEmbedUrl: `https://maps.google.com/maps?q=${encodedAddress}&t=&z=16&ie=UTF8&iwloc=&output=embed`,
 };
+
+export const socialLinks = [
+  {
+    id: 'facebook',
+    name: 'Facebook',
+    label: 'NGL School System on Facebook',
+    href: 'https://www.facebook.com/p/NGLSchoolSystem-100069503766105/',
+  },
+  {
+    id: 'instagram',
+    name: 'Instagram',
+    label: 'NGL School System on Instagram',
+    href: 'https://www.instagram.com/nglschoolsystem?lqvp=MXMzMnFzYnExbXF3YQ%3D%3D',
+  },
+];
 
 export const admissionsContent = {
   heading: 'Admissions at NGL School System',

@@ -17,7 +17,7 @@ import primaryStudentsUniform from './images/primary-students-uniform.jpg';
 import secondaryStudentsUniform from './images/secondary-students-uniform.jpg';
 import annualCertificateCeremony from './images/annual-certificate-ceremony.jpg';
 import facultyGuestVisit from './images/faculty-guest-visit.jpg';
-import principalPortraitImg from './images/principal-mehreen-shakeel.jpg';
+import principalPortraitImg from './images/principal-mehreen-qadeer.jpg';
 
 export const siteAssets = {
   schoolLogo: {
@@ -56,8 +56,8 @@ export const siteAssets = {
   },
   principalPortrait: {
     src: principalPortraitImg,
-    alt: 'Mehreen Shakeel, Principal of NGL School System',
-    label: 'Mehreen Shakeel — Principal, NGL School System',
+    alt: 'Mehreen Qadeer, Principal of NGL School System',
+    label: 'Mehreen Qadeer — Principal, NGL School System',
     objectPosition: 'object-top',
   },
   gallery: [

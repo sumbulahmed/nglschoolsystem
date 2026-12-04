@@ -1,8 +1,9 @@
-import { MapPin, Phone, Mail, User, ExternalLink } from 'lucide-react';
+import { MapPin, Phone, Mail, User, Share2, ExternalLink } from 'lucide-react';
 import { siteConfig, contactDetails, admissionsContent } from '../data/siteData';
 import PageHeader from '../components/common/PageHeader';
 import SectionHeading from '../components/common/SectionHeading';
 import Button from '../components/common/Button';
+import SocialLinks from '../components/common/SocialLinks';
 
 export default function ContactPage() {
   return (
@@ -66,15 +67,18 @@ export default function ContactPage() {
                   />
                   <div>
                     <dt className="text-xs font-semibold tracking-[0.12em] text-ink-muted uppercase">
-                      Email Address
+                      Email Addresses
                     </dt>
-                    <dd className="mt-1 text-sm font-medium text-navy sm:text-[15px]">
-                      <a
-                        href={contactDetails.emailHref}
-                        className="break-all transition-colors hover:text-sky hover:underline"
-                      >
-                        {contactDetails.email}
-                      </a>
+                    <dd className="mt-1.5 space-y-1.5 text-sm font-medium text-navy sm:text-[15px]">
+                      {contactDetails.emails.map((item) => (
+                        <a
+                          key={item.address}
+                          href={item.href}
+                          className="block break-all transition-colors hover:text-sky hover:underline"
+                        >
+                          {item.address}
+                        </a>
+                      ))}
                     </dd>
                   </div>
                 </div>
@@ -90,6 +94,21 @@ export default function ContactPage() {
                     </dt>
                     <dd className="mt-1 text-sm font-medium text-navy sm:text-[15px]">
                       {siteConfig.principal}
+                    </dd>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-4 py-4">
+                  <Share2
+                    className="mt-0.5 h-4 w-4 shrink-0 text-sky-dark"
+                    aria-hidden="true"
+                  />
+                  <div>
+                    <dt className="text-xs font-semibold tracking-[0.12em] text-ink-muted uppercase">
+                      Official Social Media
+                    </dt>
+                    <dd className="mt-2">
+                      <SocialLinks variant="light" showLabels />
                     </dd>
                   </div>
                 </div>

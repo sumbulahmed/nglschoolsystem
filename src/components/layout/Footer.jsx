@@ -6,6 +6,7 @@ import {
   contactDetails,
 } from '../../data/siteData';
 import SchoolLogo from '../common/SchoolLogo';
+import SocialLinks from '../common/SocialLinks';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -25,6 +26,14 @@ export default function Footer() {
             <p className="mt-3 text-xs text-slate-400">
               Principal: <span className="text-slate-200">{siteConfig.principal}</span>
             </p>
+
+            {/* Official Social Media */}
+            <div className="mt-5">
+              <p className="mb-2 text-[11px] font-semibold tracking-[0.14em] text-slate-400 uppercase">
+                Connect With Us
+              </p>
+              <SocialLinks variant="dark" />
+            </div>
           </div>
 
           {/* Pages */}
@@ -102,13 +111,16 @@ export default function Footer() {
               </div>
               <div>
                 <dt className="text-xs text-slate-400">Email</dt>
-                <dd className="mt-0.5">
-                  <a
-                    href={contactDetails.emailHref}
-                    className="break-all text-slate-200 transition-colors hover:text-gold"
-                  >
-                    {contactDetails.email}
-                  </a>
+                <dd className="mt-1 space-y-1">
+                  {contactDetails.emails.map((item) => (
+                    <a
+                      key={item.address}
+                      href={item.href}
+                      className="block break-all text-slate-200 transition-colors hover:text-gold"
+                    >
+                      {item.address}
+                    </a>
+                  ))}
                 </dd>
               </div>
             </dl>
