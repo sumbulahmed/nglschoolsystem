@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { ExternalLink } from 'lucide-react';
 import {
   siteConfig,
   navigationLinks,
@@ -17,14 +18,17 @@ export default function Footer() {
           <div className="lg:col-span-4">
             <SchoolLogo variant="light" />
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-slate-300">
-              Established in {siteConfig.established} in {siteConfig.location}, offering{' '}
+              Established in {siteConfig.established} in {siteConfig.area}, offering{' '}
               {siteConfig.medium}-medium education from {siteConfig.educationLevel}, affiliated
               with the {siteConfig.board}.
+            </p>
+            <p className="mt-3 text-xs text-slate-400">
+              Principal: <span className="text-slate-200">{siteConfig.principal}</span>
             </p>
           </div>
 
           {/* Pages */}
-          <div className="lg:col-span-3">
+          <div className="lg:col-span-2">
             <h3 className="font-sans text-xs font-semibold tracking-[0.14em] text-gold uppercase">
               Pages
             </h3>
@@ -51,15 +55,15 @@ export default function Footer() {
           </div>
 
           {/* Academic Summary */}
-          <div className="lg:col-span-2">
+          <div className="lg:col-span-3">
             <h3 className="font-sans text-xs font-semibold tracking-[0.14em] text-gold uppercase">
               Academics
             </h3>
             <ul className="mt-4 space-y-2.5 text-sm text-slate-300">
               <li>Montessori (Playgroup – Advance)</li>
-              <li>Primary & Middle</li>
+              <li>Primary &amp; Middle Sections</li>
               <li>Secondary (Matric — BSEK)</li>
-              <li>Science & Computer Science</li>
+              <li>Science &amp; Computer Science Groups</li>
               <li>Qanoon-e-Shariyat Classes</li>
             </ul>
           </div>
@@ -71,20 +75,41 @@ export default function Footer() {
             </h3>
             <dl className="mt-4 space-y-3 text-sm">
               <div>
-                <dt className="text-xs text-slate-400">Location</dt>
-                <dd className="mt-0.5 text-slate-200">{contactDetails.city}</dd>
-              </div>
-              <div>
                 <dt className="text-xs text-slate-400">Address</dt>
-                <dd className="mt-0.5 text-slate-300">{contactDetails.address}</dd>
+                <dd className="mt-0.5 leading-relaxed text-slate-200">
+                  {contactDetails.address}
+                </dd>
+                <a
+                  href={contactDetails.mapsSearchUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-1 inline-flex items-center gap-1 text-xs font-medium text-gold transition-colors hover:text-white"
+                >
+                  View on Google Maps
+                  <ExternalLink className="h-3 w-3" aria-hidden="true" />
+                </a>
               </div>
               <div>
-                <dt className="text-xs text-slate-400">Telephone</dt>
-                <dd className="mt-0.5 text-slate-300">{contactDetails.phone}</dd>
+                <dt className="text-xs text-slate-400">Phone</dt>
+                <dd className="mt-0.5">
+                  <a
+                    href={contactDetails.phoneHref}
+                    className="text-slate-200 transition-colors hover:text-gold"
+                  >
+                    {contactDetails.phoneDisplay}
+                  </a>
+                </dd>
               </div>
               <div>
                 <dt className="text-xs text-slate-400">Email</dt>
-                <dd className="mt-0.5 text-slate-300">{contactDetails.email}</dd>
+                <dd className="mt-0.5">
+                  <a
+                    href={contactDetails.emailHref}
+                    className="break-all text-slate-200 transition-colors hover:text-gold"
+                  >
+                    {contactDetails.email}
+                  </a>
+                </dd>
               </div>
             </dl>
           </div>
@@ -98,7 +123,7 @@ export default function Footer() {
             © {currentYear} {siteConfig.schoolName}. All rights reserved.
           </p>
           <p>
-            {siteConfig.location} · Established {siteConfig.established}
+            {siteConfig.area}, Pakistan · Established {siteConfig.established}
           </p>
         </div>
       </div>

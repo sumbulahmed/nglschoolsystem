@@ -1,10 +1,16 @@
 import { siteConfig } from '../data/siteData';
 import { montessoriLevels, schoolDivisions } from '../data/homeData';
+import { siteAssets } from '../assets';
 import PageHeader from '../components/common/PageHeader';
 import SectionHeading from '../components/common/SectionHeading';
+import MediaFrame from '../components/common/MediaFrame';
 import AdmissionsBanner from '../components/common/AdmissionsBanner';
 
 export default function AcademicsPage() {
+  const montessoriPhoto = siteAssets.academicsMontessori;
+  const primaryPhoto = siteAssets.academicsPrimary;
+  const secondaryPhoto = siteAssets.academicsFeature;
+
   return (
     <>
       <PageHeader
@@ -15,11 +21,25 @@ export default function AcademicsPage() {
       {/* Montessori Section */}
       <section className="bg-white py-16 sm:py-20">
         <div className="section-container">
-          <SectionHeading
-            eyebrow="Early Childhood Education"
-            title="Montessori Section"
-            description="Our Montessori programme introduces young learners to school life through four structured stages."
-          />
+          <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-12">
+            <div className="lg:col-span-6">
+              <SectionHeading
+                eyebrow="Early Childhood Education"
+                title="Montessori Section"
+                description="Our Montessori section introduces young learners to English-medium schooling through four clearly structured stages, building language, early numeracy, and everyday classroom confidence."
+              />
+            </div>
+
+            <div className="lg:col-span-6">
+              <MediaFrame
+                src={montessoriPhoto.src}
+                alt={montessoriPhoto.alt}
+                label={montessoriPhoto.label}
+                objectPosition={montessoriPhoto.objectPosition}
+                aspect="aspect-[16/10]"
+              />
+            </div>
+          </div>
 
           <div className="mt-10 grid grid-cols-1 gap-px border border-rule bg-rule sm:grid-cols-2 lg:grid-cols-4">
             {montessoriLevels.map((level) => (
@@ -45,7 +65,7 @@ export default function AcademicsPage() {
           <SectionHeading
             eyebrow="School Divisions"
             title="Primary, Middle, and Secondary Education"
-            description="Structured progression leading to Secondary Matriculation examinations under BSEK Karachi."
+            description="A steady academic pathway leading from foundational Primary classes through Middle school into Secondary Matriculation under the Board of Secondary Education Karachi (BSEK)."
           />
 
           <div className="mt-10 space-y-6">
@@ -92,6 +112,28 @@ export default function AcademicsPage() {
               </div>
             ))}
           </div>
+
+          {/* Primary & Secondary Student Photographs */}
+          <div className="mt-10 grid grid-cols-1 items-start gap-6 lg:grid-cols-12">
+            <div className="lg:col-span-7">
+              <MediaFrame
+                src={primaryPhoto.src}
+                alt={primaryPhoto.alt}
+                label={primaryPhoto.label}
+                objectPosition={primaryPhoto.objectPosition}
+                aspect="aspect-[20/9]"
+              />
+            </div>
+            <div className="lg:col-span-5">
+              <MediaFrame
+                src={secondaryPhoto.src}
+                alt={secondaryPhoto.alt}
+                label={secondaryPhoto.label}
+                objectPosition={secondaryPhoto.objectPosition}
+                aspect="aspect-[4/3]"
+              />
+            </div>
+          </div>
         </div>
       </section>
 
@@ -101,16 +143,16 @@ export default function AcademicsPage() {
           <div className="grid grid-cols-1 divide-y divide-rule border border-rule md:grid-cols-2 md:divide-x md:divide-y-0">
             <div className="p-8 sm:p-10">
               <p className="text-xs font-semibold tracking-[0.14em] text-sky-dark uppercase">
-                Language & Affiliation
+                Language &amp; Affiliation
               </p>
               <h2 className="mt-2 font-serif text-2xl font-semibold text-navy">
-                English-Medium & BSEK Karachi
+                English-Medium &amp; BSEK Karachi
               </h2>
               <p className="mt-4 text-[15px] leading-relaxed text-ink-muted">
                 All academic instruction is conducted in English, supporting clarity in reading,
-                writing, and subject comprehension from Playgroup through Matriculation. At the
+                writing, and subject comprehension from Montessori through Matriculation. At the
                 Secondary level, students prepare for board examinations conducted by the{' '}
-                {siteConfig.board}.
+                {siteConfig.board} in either the Science or Computer Science group.
               </p>
             </div>
 

@@ -15,7 +15,7 @@ export default function HeroSection() {
         <div className="section-container py-14 sm:py-18 lg:py-22">
           <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
             {/* Editorial Copy */}
-            <div className="lg:col-span-7">
+            <div className="lg:col-span-6">
               <div className="flex items-center gap-3">
                 <span className="h-[2px] w-7 bg-gold" aria-hidden="true" />
                 <p className="text-xs font-semibold tracking-[0.14em] text-gold uppercase">
@@ -45,15 +45,16 @@ export default function HeroSection() {
               </div>
             </div>
 
-            {/* Official Campus Photograph Frame */}
-            <div className="lg:col-span-5">
+            {/* Official School Photograph Frame */}
+            <div className="lg:col-span-6">
               <MediaFrame
                 src={campusAsset.src}
                 alt={campusAsset.alt}
                 label={campusAsset.label}
-                note={campusAsset.note}
+                objectPosition={campusAsset.objectPosition}
                 aspect="aspect-[4/3]"
                 theme="dark"
+                eager
               />
             </div>
           </div>

@@ -11,20 +11,36 @@ export default function MediaFrame({
   label,
   note,
   aspect = 'aspect-[4/3]',
+  objectPosition = 'object-center',
+  eager = false,
   theme = 'light',
   className = '',
 }) {
+  const isDark = theme === 'dark';
+
   if (src) {
     return (
-      <figure className={`overflow-hidden border border-rule bg-surface ${className}`}>
+      <figure
+        className={`overflow-hidden border ${
+          isDark ? 'border-white/20 bg-navy-dark' : 'border-rule bg-surface'
+        } ${className}`}
+      >
         <img
           src={src}
           alt={alt || label || 'NGL School System photograph'}
-          loading="lazy"
-          className={`${aspect} w-full object-cover`}
+          loading={eager ? 'eager' : 'lazy'}
+          decoding={eager ? 'sync' : 'async'}
+          fetchPriority={eager ? 'high' : undefined}
+          className={`${aspect} w-full object-cover ${objectPosition}`}
         />
         {label && (
-          <figcaption className="border-t border-rule bg-white px-4 py-2.5 text-xs text-ink-muted">
+          <figcaption
+            className={`border-t px-4 py-2.5 text-xs leading-relaxed ${
+              isDark
+                ? 'border-white/15 bg-navy-dark text-slate-300'
+                : 'border-rule bg-white text-ink-muted'
+            }`}
+          >
             {label}
           </figcaption>
         )}
@@ -32,12 +48,10 @@ export default function MediaFrame({
     );
   }
 
-  const isDark = theme === 'dark';
-
   return (
     <div
       role="img"
-      aria-label={alt || label || 'Replaceable photograph placeholder'}
+      aria-label={alt || label || 'Photograph placeholder'}
       className={`relative flex ${aspect} w-full flex-col items-center justify-center border p-6 text-center ${
         isDark
           ? 'border-white/20 bg-navy-dark text-slate-200'

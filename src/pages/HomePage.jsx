@@ -1,5 +1,6 @@
 import HeroSection from '../components/home/HeroSection';
 import WelcomeSection from '../components/home/WelcomeSection';
+import PrincipalMessageSection from '../components/common/PrincipalMessageSection';
 import AcademicSections from '../components/home/AcademicSections';
 import AcademicCharacterSection from '../components/home/AcademicCharacterSection';
 import ObjectivesSection from '../components/home/ObjectivesSection';
@@ -11,6 +12,7 @@ export default function HomePage() {
     <>
       <HeroSection />
       <WelcomeSection />
+      <PrincipalMessageSection />
       <AcademicSections />
       <AcademicCharacterSection />
       <ObjectivesSection />

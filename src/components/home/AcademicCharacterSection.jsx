@@ -4,7 +4,7 @@ import SectionHeading from '../common/SectionHeading';
 import MediaFrame from '../common/MediaFrame';
 
 export default function AcademicCharacterSection() {
-  const classroomAsset = siteAssets.academicsFeature;
+  const featureAsset = siteAssets.academicsFeature;
 
   return (
     <section
@@ -13,13 +13,13 @@ export default function AcademicCharacterSection() {
     >
       <div className="section-container">
         <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-12 lg:gap-12">
-          {/* Replaceable Classroom Photograph */}
+          {/* School Photograph */}
           <div className="lg:col-span-5">
             <MediaFrame
-              src={classroomAsset.src}
-              alt={classroomAsset.alt}
-              label={classroomAsset.label}
-              note={classroomAsset.note}
+              src={featureAsset.src}
+              alt={featureAsset.alt}
+              label={featureAsset.label}
+              objectPosition={featureAsset.objectPosition}
               aspect="aspect-[4/3]"
             />
           </div>

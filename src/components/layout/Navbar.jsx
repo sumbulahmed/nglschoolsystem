@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { NavLink, useLocation } from 'react-router-dom';
-import { Menu, X } from 'lucide-react';
-import { navigationLinks, siteConfig } from '../../data/siteData';
+import { Menu, X, Phone, Mail } from 'lucide-react';
+import { navigationLinks, siteConfig, contactDetails } from '../../data/siteData';
 import SchoolLogo from '../common/SchoolLogo';
 import Button from '../common/Button';
 
@@ -29,19 +29,32 @@ export default function Navbar() {
     <header className="sticky top-0 z-50 w-full border-b border-rule bg-white">
       {/* Institutional Top Utility Bar */}
       <div className="hidden bg-navy-dark text-xs text-slate-300 sm:block">
-        <div className="section-container flex h-8 items-center justify-between">
+        <div className="section-container flex h-9 items-center justify-between gap-4">
           <span>
-            {siteConfig.location} · Established {siteConfig.established}
+            {siteConfig.area} · Established {siteConfig.established} · {siteConfig.educationLevel}
           </span>
-          <span>
-            {siteConfig.educationLevel} · {siteConfig.medium} Medium · {siteConfig.boardShort}
-          </span>
+          <div className="flex items-center gap-5">
+            <a
+              href={contactDetails.phoneHref}
+              className="inline-flex items-center gap-1.5 text-slate-200 transition-colors hover:text-gold"
+            >
+              <Phone className="h-3.5 w-3.5 text-gold" aria-hidden="true" />
+              <span>{contactDetails.phoneDisplay}</span>
+            </a>
+            <a
+              href={contactDetails.emailHref}
+              className="hidden items-center gap-1.5 text-slate-200 transition-colors hover:text-gold md:inline-flex"
+            >
+              <Mail className="h-3.5 w-3.5 text-gold" aria-hidden="true" />
+              <span>{contactDetails.email}</span>
+            </a>
+          </div>
         </div>
       </div>
 
       {/* Main Navigation Bar */}
       <nav
-        className="section-container flex h-16 items-center justify-between gap-4 lg:h-[74px]"
+        className="section-container flex h-[68px] items-center justify-between gap-4 lg:h-[76px]"
         aria-label="Main navigation"
       >
         <SchoolLogo variant="dark" />
@@ -105,7 +118,7 @@ export default function Navbar() {
                   end={link.to === '/'}
                   className={({ isActive }) =>
                     `block py-3 text-[15px] font-medium transition-colors ${
-                      isActive ? 'text-navy font-semibold' : 'text-ink-muted hover:text-navy'
+                      isActive ? 'font-semibold text-navy' : 'text-ink-muted hover:text-navy'
                     }`
                   }
                 >
@@ -119,6 +132,23 @@ export default function Navbar() {
             <Button to="/contact" variant="navy" size="md" className="w-full">
               Contact Us
             </Button>
+          </div>
+
+          <div className="mt-4 flex flex-col gap-2 border-t border-rule pt-4 text-xs text-ink-muted">
+            <a
+              href={contactDetails.phoneHref}
+              className="inline-flex items-center gap-2 font-medium text-navy hover:text-sky"
+            >
+              <Phone className="h-3.5 w-3.5 text-sky-dark" aria-hidden="true" />
+              <span>{contactDetails.phoneDisplay}</span>
+            </a>
+            <a
+              href={contactDetails.emailHref}
+              className="inline-flex items-center gap-2 font-medium text-navy hover:text-sky"
+            >
+              <Mail className="h-3.5 w-3.5 text-sky-dark" aria-hidden="true" />
+              <span>{contactDetails.email}</span>
+            </a>
           </div>
         </div>
       )}

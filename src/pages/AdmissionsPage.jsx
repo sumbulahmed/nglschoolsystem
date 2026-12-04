@@ -5,16 +5,16 @@ import PageHeader from '../components/common/PageHeader';
 import Button from '../components/common/Button';
 
 /**
- * Admissions Page — strictly limited to the confirmed admissions notice
- * and direct contact CTA. No fee structures, requirements, eligibility criteria,
- * required documents, procedures, dates/deadlines, or personal-info forms.
+ * Admissions Page — strictly limited to the confirmed direct-contact notice
+ * and Contact Us link. No fee structures, requirements, required documents,
+ * age criteria, or admission eligibility details are published.
  */
 export default function AdmissionsPage() {
   return (
     <>
       <PageHeader
         title="Admissions"
-        lead="Information regarding admission inquiries at NGL School System."
+        lead="Admission inquiries for NGL School System, Orangi Town, Karachi."
       />
 
       <section className="bg-white py-16 sm:py-22">
@@ -37,20 +37,20 @@ export default function AdmissionsPage() {
             </div>
           </div>
 
-          {/* Factual School Scope Summary (No requirements, fees, dates, or procedures) */}
+          {/* Factual Academic Scope Summary (No fees, requirements, age criteria, or eligibility details) */}
           <div className="mx-auto mt-12 max-w-2xl border-t border-rule pt-10">
             <h3 className="text-xs font-semibold tracking-[0.14em] text-sky-dark uppercase">
               Academic Scope Offered
             </h3>
             <dl className="mt-5 divide-y divide-rule border-y border-rule text-sm">
               <div className="grid grid-cols-1 gap-1 py-3.5 sm:grid-cols-3">
-                <dt className="font-medium text-navy">Education Level</dt>
+                <dt className="font-medium text-navy">Education</dt>
                 <dd className="text-ink-muted sm:col-span-2">{siteConfig.educationLevel}</dd>
               </div>
               <div className="grid grid-cols-1 gap-1 py-3.5 sm:grid-cols-3">
-                <dt className="font-medium text-navy">Montessori Sections</dt>
+                <dt className="font-medium text-navy">Montessori Levels</dt>
                 <dd className="text-ink-muted sm:col-span-2">
-                  {montessoriLevels.map((l) => l.name).join(', ')}
+                  {montessoriLevels.map((level) => level.name).join(', ')}
                 </dd>
               </div>
               <div className="grid grid-cols-1 gap-1 py-3.5 sm:grid-cols-3">
@@ -62,6 +62,10 @@ export default function AdmissionsPage() {
               <div className="grid grid-cols-1 gap-1 py-3.5 sm:grid-cols-3">
                 <dt className="font-medium text-navy">Medium of Instruction</dt>
                 <dd className="text-ink-muted sm:col-span-2">{siteConfig.medium}</dd>
+              </div>
+              <div className="grid grid-cols-1 gap-1 py-3.5 sm:grid-cols-3">
+                <dt className="font-medium text-navy">Islamic Education</dt>
+                <dd className="text-ink-muted sm:col-span-2">Qanoon-e-Shariyat classes</dd>
               </div>
             </dl>
           </div>

@@ -13,8 +13,8 @@ export default function AcademicSections() {
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <SectionHeading
             eyebrow="Academic Structure"
-            title="Playgroup to Matric Education"
-            description="A continuous English-medium progression from early Montessori years through Secondary Matriculation under BSEK Karachi."
+            title="Montessori to Matric Education"
+            description="A continuous English-medium progression from Playgroup and Montessori years through Primary, Middle, and Secondary Matriculation under BSEK Karachi."
             headingId="academics-heading"
           />
           <Link

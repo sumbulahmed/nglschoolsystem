@@ -16,7 +16,7 @@ export default function NewsEventsPage() {
           <SectionHeading
             eyebrow="Notice Board"
             title="Announcements & Updates"
-            description="Verified notices and school event updates will be posted here as they are issued by the administration."
+            description="Official school notices and upcoming event updates are posted here as announced by the school office."
           />
 
           <div className="mt-10 divide-y divide-rule border-y border-rule">
