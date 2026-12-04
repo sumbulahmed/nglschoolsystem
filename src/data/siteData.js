@@ -7,7 +7,7 @@
  * - Principal: Mehreen Shakeel
  * - Address: C-17, Sector 12-L, Orangi Town, Karachi, Pakistan
  * - Contact Number: +92 335 2308732
- * - Email: nglschoolsystem@gmail.com
+ * - Email: info@nglschoolsystem.online
  * - Education: Montessori to Matric
  * - Education Board: Board of Secondary Education Karachi (BSEK)
  * - Medium of Instruction: English
@@ -51,8 +51,8 @@ export const contactDetails = {
   address: fullAddress,
   phoneDisplay: '+92 335 2308732',
   phoneHref: 'tel:+923352308732',
-  email: 'nglschoolsystem@gmail.com',
-  emailHref: 'mailto:nglschoolsystem@gmail.com',
+  email: 'info@nglschoolsystem.online',
+  emailHref: 'mailto:info@nglschoolsystem.online',
   mapsSearchUrl: `https://www.google.com/maps/search/?api=1&query=${encodedAddress}`,
   mapsEmbedUrl: `https://maps.google.com/maps?q=${encodedAddress}&t=&z=16&ie=UTF8&iwloc=&output=embed`,
 };
